@@ -21,7 +21,7 @@ object NoteService : CrudService<Note> {
                 res = note
             }
         }
-        return res ?: throw NoteNotFoundException("note not found with id $noteId")
+        return res ?: throw NoteNotFoundException("note not found with id $id")
     }
 
     override fun getAll(): MutableList<Note> {
